@@ -25,7 +25,8 @@ git submodules init
 git submodules update
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DWITH_PORTAUDIO=OFF -DWITH_ALSA=ON -DWITH_PORTMIDI=ON ..
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DWITH_PORTAUDIO=OFF \
+      -DWITH_ALSA=ON -DWITH_PORTMIDI=ON ..
 make
 ```
 
