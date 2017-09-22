@@ -13,9 +13,9 @@ The following dependencies required:
 ### Ubuntu 16.04
 
 ```
-sudo apt-get install pkg-config libasound2-dev libmodplug-dev  \
-    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev libfftw3-dev \
-    tcllib tklib
+sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
+    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev \
+    libfftw3-dev tcllib tklib
 ```
 
 ## compiling from sources
@@ -26,9 +26,20 @@ git submodules init
 git submodules update
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DWITH_PORTAUDIO=OFF \
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DWITH_PORTAUDIO=OFF \
       -DWITH_ALSA=ON -DWITH_PORTMIDI=ON ..
 make
+make test
+make package
 ```
+
+Now you've got **puredata-0.47.1_ceammc-Linux.deb**
+
+Install it with:
+```
+sudo dpkg -i puredata-0.47.1_ceammc-Linux.deb
+```
+
+
 
 ## Windows
