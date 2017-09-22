@@ -14,7 +14,8 @@ The following dependencies required:
 
 ```
 sudo apt-get install pkg-config libasound2-dev libmodplug-dev  \
-    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev libfftw3-dev
+    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev libfftw3-dev \
+    tcllib tklib
 ```
 
 ## compiling from sources
