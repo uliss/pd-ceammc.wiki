@@ -4,12 +4,20 @@
 
 The following dependencies required:
 
-- portaudio
+- alsa
 - tcl/tk
 - libsndfile
 - libfftw
+- boost
 
-Now only installation from source code is supported:
+### Ubuntu 16.04
+
+```
+sudo apt-get install pkg-config libasound2-dev libmodplug-dev  \
+    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev libfftw3-dev
+```
+
+## compiling from sources
 
 ```
 git clone https://github.com/uliss/pure-data
@@ -17,7 +25,7 @@ git submodules init
 git submodules update
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DWITH_PORTAUDIO=OFF -DWITH_ALSA=ON ..
 make
 ```
 
