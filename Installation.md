@@ -40,10 +40,14 @@ Install it with:
 sudo dpkg -i puredata-0.47.1_ceammc-Linux.deb
 ```
 
-### CentOS
+### CentOS 6.9
 
 ```
-yum install git
+yum install wget
+# we need newer boost-devel
+wget http://repo.enetres.net/enetres.repo -O /etc/yum/repos.d/enetres.repo
+yum install git cmake epel-release libmodplug-devel fftw-devel tcl tcllib tk tklib asla-lib-devel
+    jack-audio-connection-kit-devel boost-devel gcc gcc-c++ make openssl-devel 
 ```
 
 ## Windows
