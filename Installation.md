@@ -40,6 +40,10 @@ Install it with:
 sudo dpkg -i puredata-0.47.1_ceammc-Linux.deb
 ```
 
+### CentOS
 
+```
+yum install git
+```
 
 ## Windows
