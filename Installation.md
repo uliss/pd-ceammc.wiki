@@ -15,7 +15,7 @@ The following dependencies required:
 ```
 sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
     libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev \
-    libfftw3-dev tcllib tklib alsa-utils build-essential
+    libjack-jackd2-dev libfftw3-dev tcllib tklib alsa-utils build-essential
 ```
 
 ## compiling from sources
@@ -27,7 +27,7 @@ git submodule update
 mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr -DWITH_PORTAUDIO=OFF \
-      -DWITH_ALSA=ON -DWITH_PORTMIDI=ON ..
+      -DWITH_ALSA=ON -DWITH_JACK=ON -DWITH_PORTMIDI=ON ..
 make
 make test
 make package
