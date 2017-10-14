@@ -22,6 +22,7 @@ sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
 
 ```
 git clone https://github.com/uliss/pure-data
+cd pure-data
 git submodule init
 git submodule update
 mkdir build
