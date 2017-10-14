@@ -28,17 +28,18 @@ git submodule update
 mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr -DWITH_PORTAUDIO=OFF \
-      -DWITH_ALSA=ON -DWITH_JACK=ON -DWITH_PORTMIDI=ON ..
+      -DCMAKE_BUILD_TYPE=Release -DWITH_ALSA=ON \
+      -DWITH_JACK=ON -DWITH_PORTMIDI=ON ..
 make
 make test
 make package
 ```
 
-Now you've got **puredata-0.47.1_ceammc-Linux.deb**
+Now you've got **pd-ceammc-2017.10-0.47.1_xenial_x86_64.deb**
 
 Install it with:
 ```
-sudo dpkg -i puredata-0.47.1_ceammc-Linux.deb
+sudo dpkg -i pd-ceammc-2017*.deb
 ```
 
 ### CentOS 6.9
