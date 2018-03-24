@@ -13,7 +13,7 @@
 * `make messages` - extract GETTEXT messages from Pd source and add them to `po/template.pot` file
 * `make ceammc_messages` - extract GETTEXT messages from CEAMMC library source and add them to `po/template.pot` file
 * `make messages_merge` - merge GETTEXT messages from `po/template.pot` to translation files: `po/ru.po` etc.
-
+* `make ceammc_lib` - build CEAMMC tar.gz archive
 
 **macosx only**
 * `make app` - build application bundle in *dist* directory: dist/Pd-ceammc-DATE.app 
