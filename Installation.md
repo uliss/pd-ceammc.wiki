@@ -15,7 +15,8 @@ The following dependencies required:
 ```
 sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
     libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev \
-    libjack-jackd2-dev libfftw3-dev tcllib tklib alsa-utils build-essential
+    libjack-jackd2-dev libfftw3-dev tcllib tklib alsa-utils build-essential \
+    patchelf
 ```
 
 ## compiling from sources
