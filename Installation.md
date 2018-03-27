@@ -47,7 +47,7 @@ sudo dpkg -i pd-ceammc-2017*.deb
 
 ```
 yum install gcc gcc-c++ avahi-compat-libdns_sd-devel libsndfile-devel
-yum install git cmake epel-release libmodplug-devel fftw-devel tcl tcllib tk tklib alsa-lib-devel
+yum install git cmake epel-release libmodplug-devel fftw-devel tcl tcllib tk tklib alsa-lib-devel \
     jack-audio-connection-kit-devel boost-devel gcc gcc-c++ make openssl-devel 
 ```
 
