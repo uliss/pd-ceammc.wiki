@@ -46,7 +46,7 @@ sudo dpkg -i pd-ceammc-2017*.deb
 ### CentOS 6.9
 
 ```
-yum install gcc gcc-c++
+yum install gcc gcc-c++ avahi-compat-libdns_sd-devel
 yum install wget
 # we need newer boost-devel
 wget http://repo.enetres.net/enetres.repo -O /etc/yum/repos.d/enetres.repo
