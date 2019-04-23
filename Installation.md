@@ -19,6 +19,16 @@ sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
     patchelf git
 ```
 
+### Ubuntu 18.04
+
+```
+sudo apt-get install cmake pkg-config libasound2-dev libmodplug-dev  \
+    libboost-dev gettext libavahi-compat-libdnssd-dev libsndfile1-dev \
+    libjack-jackd2-dev libfftw3-dev tcllib tklib alsa-utils build-essential \
+    patchelf git libarmadillo-dev libusb-1.0.0-dev libglib2.0-dev libxcb-randr0-dev \
+    libxcb-util-dev libxcb1-dev x11proto-dev
+```
+
 ## compiling from sources
 
 ```
