@@ -9,6 +9,7 @@ Available for MacOSX, Windows and Linux.
 ## Build
 
 [Build from sources](Build-from-sources)
+
 [Build options](Build-options)
 
 ## Screenshots
