@@ -5,3 +5,7 @@ Welcome to the PureData CEAMMC wiki!
 Available for MacOSX, Windows and Linux.
 
 [Build from sources](Build-from-sources)
+
+## Screenshots
+
+![](/images/ubuntu_screen_01.png)
