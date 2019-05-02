@@ -6,6 +6,10 @@ Welcome to the PureData CEAMMC wiki!
 
 Available for MacOSX, Windows and Linux.
 
+## Install
+
+[Installation](Installation)
+
 ## Build
 
 [Build from sources](Build-from-sources)
